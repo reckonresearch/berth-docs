@@ -7,7 +7,7 @@
 Or from source, to run the tests and the harness:
 
     git clone https://github.com/reckonresearch/reckon
-    cd berth
+    cd reckon
     python -m pip install -e .
 
 berth's core is standard-library Python. No GPU, no account, no API key. It runs
