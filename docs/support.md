@@ -15,7 +15,7 @@ python -m bench.fit_overhead traces.jsonl
 python -m bench.validate     traces.jsonl --prefill-overhead-ms <fitted>
 ```
 
-[Open an issue](https://github.com/reckonresearch/berth/issues) with those
+[Open an issue](https://github.com/reckonresearch/reckon/issues) with those
 attached. Disputes that arrive with traces outrank everything else, and
 unfavourable results publish.
 
@@ -24,7 +24,7 @@ numbers, so it is safe to share.
 
 ## Something is broken
 
-[GitHub issues](https://github.com/reckonresearch/berth/issues). Include the
+[GitHub issues](https://github.com/reckonresearch/reckon/issues). Include the
 berth version (`pip show berth-placement`), your Python version, and the full
 traceback.
 
@@ -45,7 +45,7 @@ lines, and it ships tagged `prior` until someone measures it.
 
 ## Contributing code
 
-See [CONTRIBUTING.md](https://github.com/reckonresearch/berth/blob/main/CONTRIBUTING.md).
+See [CONTRIBUTING.md](https://github.com/reckonresearch/reckon/blob/main/CONTRIBUTING.md).
 Two rules specific to this project:
 
 - A new check needs a negative test. A rule that only passes its own example
@@ -56,7 +56,7 @@ Two rules specific to this project:
 ## Security
 
 Report privately per
-[SECURITY.md](https://github.com/reckonresearch/berth/blob/main/SECURITY.md).
+[SECURITY.md](https://github.com/reckonresearch/reckon/blob/main/SECURITY.md).
 Do not open a public issue for a vulnerability.
 
 ## Everything else
