@@ -9,8 +9,8 @@ exclude_docs: |
   assets/README.md
 site_description: Adaptive placement infrastructure for AI inference. Predict what a workload costs on a given accelerator before you rent it, measure what it actually does, and move it when the answer changes.
 site_url: https://docs.reckonresearch.com/
-repo_url: https://github.com/reckonresearch/berth
-repo_name: reckonresearch/berth
+repo_url: https://github.com/reckonresearch/reckon
+repo_name: reckonresearch/reckon
 
 theme:
   name: material

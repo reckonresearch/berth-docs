@@ -46,7 +46,7 @@ prefill within peak, first-token latency responding to token count, effective
 bandwidth constant across context where the device has one access pattern.
 
 **Only physical impossibility refuses a file.** Everything else prints and
-passes. Seven of the eleven defects in this project were checks that rejected
+passes. Seven of the seventeen defects in this project were checks that rejected
 correct data, and one nearly discarded the most valuable cell in the corpus.
 
 ## Contributing
@@ -56,4 +56,4 @@ measurement and every contributed cell is published with its provenance.
 
 [Verify and contribute](verify-and-contribute.md) ·
 [Validation record](validation-p0.md) ·
-[Defect register](https://github.com/reckonresearch/berth/blob/main/DEFECTS.md)
+[Defect register](https://github.com/reckonresearch/reckon/blob/main/DEFECTS.md)

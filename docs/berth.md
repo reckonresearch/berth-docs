@@ -28,7 +28,7 @@ learned components, no training data.
 
 Every number is auditable by hand, and every prediction ships with the
 physical term that produced it plus a label saying whether that term rests on
-a measurement or a datasheet. Six cells are measured today; everything else in
+a measurement or a datasheet. Seven cells are measured today; everything else in
 the fleet is a spec-sheet prior and says so on every line.
 
 [The physics, term by term](the-physics.md)

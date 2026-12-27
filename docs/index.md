@@ -98,7 +98,7 @@ datasheet.
 It runs in your environment. Nothing leaves your machine.
 
 When it is wrong, [we publish that
-too](https://github.com/reckonresearch/berth/blob/main/DEFECTS.md): eleven
+too](https://github.com/reckonresearch/reckon/blob/main/DEFECTS.md): seventeen
 instrument failures, what caused each, and the test that fails if it returns.
 A measurement tool that has never been caught lying has not been used hard
 enough.

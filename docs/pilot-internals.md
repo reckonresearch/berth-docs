@@ -65,16 +65,18 @@ wants it, which is a product problem rather than a threshold one.
 
 ## `berth.github`: the smallest surface that opens a pull request
 
-Read a file, write a branch, open a pull request. It **cannot** merge, cannot
-write to a default branch, and cannot touch an undeclared path. Enforced in
-code rather than in a token scope: a scope is a promise about configuration
-and this is a promise about code. `merge()` exists solely to raise.
+Read a file, write a branch, open a pull request. It **cannot** push to a
+default branch or touch an undeclared path. It merges only a pull request it
+opened, and only through `merge_proposal`, which needs the policy that allows it
+and writes that policy into the merge commit. Enforced in code rather than in a
+token scope: a scope is a promise about configuration and this is a promise
+about code. Plain `merge()` exists solely to raise.
 
 An edit matching zero lines or two is refused rather than guessed. Zero means
 the estimate is stale and re-estimating is correct; two is ambiguous. An agent
 that guesses at a deployment file has its access revoked once.
 
-See [gateway templates](https://github.com/reckonresearch/berth/tree/main/contrib/gateway)
+See [gateway templates](https://github.com/reckonresearch/reckon/tree/main/contrib/gateway)
 for running the holdout assignment at Envoy, NGINX, ALB or Istio, which needs
 no application code.
 

@@ -8,6 +8,11 @@ workload is proven rather than claimed.
 A method for establishing what a workload *would have* cost, so a change in
 placement can be billed on the difference.
 
+!!! note "Reckon does not bill this way"
+    Reckon does not charge a share of savings. The billing terms in sections 6,
+    8.3 and 9 show how any two parties could use the method to split a saving.
+    The measurement rules apply whatever the price is.
+
 !!! info "Why this is public"
     A savings-share contract turns on one unobservable number: what you would
     have spent had you changed nothing. Energy performance contracting had the

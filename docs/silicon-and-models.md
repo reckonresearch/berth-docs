@@ -7,10 +7,10 @@ peak compute, memory bandwidth, memory capacity, and a list price. The two cards
 below marked MEASURED have been validated against real hardware traces; the rest
 carry spec-sheet priors and are labeled accordingly.
 
-Six cells are measured today across three memory technologies and two vendors:
-L40S under vLLM and again under SGLang, H100 PCIe, H100 SXM at bf16 and at fp8,
-A100 80GB with a mixture-of-experts model, and MI300X. That last one is the
-first non-NVIDIA cell in the corpus.
+Seven cells are measured and published today, across three memory technologies
+and two vendors. Llama 3 8B runs on L40S, H100 PCIe, A100 80GB, MI300X, and H100
+SXM at bf16 and again at fp8. Qwen3 30B A3B, a mixture-of-experts model, runs on
+A100 80GB. MI300X is the first non-NVIDIA cell in the corpus.
 
 A cell is one accelerator running one model under one serving stack at one
 precision. A card marked MEASURED has at least one cell; it does not mean every

@@ -6,7 +6,7 @@
 
 Or from source, to run the tests and the harness:
 
-    git clone https://github.com/reckonresearch/berth
+    git clone https://github.com/reckonresearch/reckon
     cd berth
     python -m pip install -e .
 

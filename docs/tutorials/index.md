@@ -20,7 +20,7 @@ runs with zero accelerators.
 
 ```bash
 pip install berth-placement
-git clone https://github.com/reckonresearch/berth && cd berth
+git clone https://github.com/reckonresearch/reckon && cd reckon
 python tutorials/101_hello_berth.py
 ```
 
